@@ -7,11 +7,11 @@ class Pimatika < Formula
   on_macos do
     on_arm do
       url "https://github.com/kionowo/pimatika/releases/download/v#{version}/pimatika-cli-aarch64-apple-darwin"
-      sha256 "289c023f1be5811d9b2585418ba285b7b1f6724cd3f940aa18b2057e8eaddddb"
+      sha256 "236627ac2b74c2475cdcf9de47cb681e77380fd43c1545f5636c2e5f44db39a8"
     end
     on_intel do
       url "https://github.com/kionowo/pimatika/releases/download/v#{version}/pimatika-cli-x86_64-apple-darwin"
-      sha256 "c64e1a629fde23b6f78311d6e1f5fc56ea7978c6da38303e947f4ba4d56b2f0c"
+      sha256 "485d377f74e6c55e4530173968af9adb461b345858645cb87fe976c7082587f1"
     end
   end
 
