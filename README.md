@@ -9,4 +9,8 @@ brew install kionowo/pimatika/pimatika
 
 Homebrew checks each binary against the SHA-256 pinned in `Formula/pimatika.rb`,
 which matches the `SHA256SUMS` published with the release. The Python binding
-is installed separately, from the release's wheels.
+is installed separately, from PyPI (CPython 3.12):
+
+```sh
+pip install pimatika
+```
